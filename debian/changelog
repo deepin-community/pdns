@@ -1,3 +1,13 @@
+pdns (4.9.20-0+deb13u1) trixie-security; urgency=medium
+
+  * New upstream version 4.9.20, fixing security issues
+    CVE-2026-123757, CVE-2026-123758, CVE-2026-123756,
+    CVE-2026-123759, CVE-2026-123760, CVE-2026-123761,
+    CVE-2026-123762, CVE-2026-123764, CVE-2026-124727,
+    CVE-2026-124728 (Closes: #1155794)
+
+ -- Chris Hofstaedtler <zeha@debian.org>  Sun, 29 Nov 2026 21:22:44 +0100
+
 pdns (4.9.18-0+deb13u1) trixie-security; urgency=medium
 
   * New upstream version 4.9.18, fixing security issue
