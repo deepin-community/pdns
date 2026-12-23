@@ -488,7 +488,6 @@ top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
 noinst_LTLIBRARIES = libyahttp.la
 libyahttp_la_SOURCES = \
-	cookie.hpp \
 	exception.hpp \
 	reqresp.cpp \
 	reqresp.hpp \
